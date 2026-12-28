@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loonex Labs · Small apps for things worth keeping</title>
+<meta name="description" content="Loonex Labs is a small company in Dublin, Ireland. We make MeMemories, printed photo books from your phone, and Spoon Clan, your family’s cookbook.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loonexlabs.com/">
+<meta property="og:title" content="Loonex Labs">
+<meta property="og:description" content="Small apps for things worth keeping. Makers of MeMemories and Spoon Clan.">
+<meta property="og:image" content="https://loonexlabs.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fcfbf6">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Nunito;src:url(/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{--teal:#1f4f4c;--paper:#fcfbf6;--coral:#ea5b56;--mint:#abd2c5;--plum:#35173e;--cream:#fff3d6;--soft:#4b6967}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:500 1.125rem/1.6 Nunito,system-ui,sans-serif;color:var(--teal);background:var(--paper)}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--coral);outline-offset:4px;border-radius:6px}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.25rem;text-decoration:none}
+.brand img{width:44px;height:44px}
+nav{display:flex;gap:24px;font-weight:700}
+nav a{text-decoration:none;padding:8px 0}nav a:hover{text-decoration:underline}
+h1{font-weight:900;font-size:clamp(2.75rem,8.4vw,6.25rem);line-height:1;letter-spacing:-.03em;max-width:11em;text-wrap:balance}
+.hero{padding-top:clamp(48px,9vw,112px);padding-bottom:clamp(56px,9vw,112px)}
+.hero p{font-size:clamp(1.15rem,2vw,1.4rem);max-width:34em;margin-top:28px;color:var(--soft)}
+h2{font-weight:900;font-size:clamp(2rem,4.4vw,3.25rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+.app{border-radius:36px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;min-height:520px;margin-bottom:28px}
+.app .txt{padding:clamp(32px,5vw,64px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:20px}
+.name{display:flex;align-items:center;gap:14px;font-weight:800}
+.name img{width:56px;height:56px;border-radius:14px}
+.mm{background:var(--teal);color:var(--paper)}
+.sc{background:var(--plum);color:var(--cream)}
+.pic{position:relative;min-height:320px}
+.mm .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sc .pic{background:#ded2ff;overflow:hidden}
+.sc .pic img{position:absolute;width:min(300px,72%);left:50%;top:56px;transform:translateX(-50%);border-radius:32px;border:8px solid var(--plum);height:auto}
+.btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 26px;border-radius:999px;margin-top:8px}
+.mm .btn{background:var(--paper);color:var(--teal)}.sc .btn{background:#ff753d;color:#2a1031}
+.btn:hover{text-decoration:underline}
+.note{font-size:1rem;opacity:.85}
+.contact{padding-top:clamp(56px,9vw,112px);padding-bottom:clamp(56px,9vw,112px);display:grid;grid-template-columns:1.1fr 1fr;gap:32px 48px}
+dl{display:grid;gap:24px}dt{font-weight:800}dd{margin:0}dd a{overflow-wrap:anywhere}
+footer{border-top:2px solid #dfe6df;font-size:1rem;color:var(--soft)}
+footer .wrap{padding-top:32px;padding-bottom:48px;display:grid;grid-template-columns:1.1fr 1fr;gap:20px 48px}
+@media(max-width:800px){.app,.contact,footer .wrap{grid-template-columns:1fr}.app{border-radius:28px}.mm .pic{min-height:360px}.sc .pic{min-height:440px}nav{gap:18px}}
+@media(max-width:420px){.brand span{font-size:1.1rem}.brand img{width:38px;height:38px}nav{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><img src="/favicon.svg" alt="" width="44" height="44"><span>Loonex Labs</span></a>
+<nav aria-label="Main"><a href="/#apps">Apps</a><a href="/#contact">Contact</a></nav>
+</div></header>
+<main><section class="wrap hero"><h1>That page isn’t here.</h1><p><a href="/">Go to the Loonex Labs home page</a></p></section></main>
+<footer><div class="wrap">
+<p><strong>Loonex Labs Limited</strong><br>Registered in Ireland, company number 832603<br>40 Dame Street, Dublin 2, D02 VA44, Ireland</p>
+<p>This website sets no cookies and has no analytics. Each app has its own privacy policy: <a href="https://mememories.app/privacy">MeMemories</a>, <a href="https://spoonclan.app/privacy/">Spoon Clan</a>.</p>
+</div></footer>
+</body>
+</html>
